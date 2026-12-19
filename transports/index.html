@@ -26,7 +26,7 @@ footer{opacity:.85;font-size:13px;padding:0 16px 34px;line-height:1.6}.hide{disp
 <header class="hero"><div class="logo" aria-hidden="true">⛴</div>
 <h1>Niua Transports</h1>
 <p class="sub">Ferry, bus et avions inter-îles, en un coup d’œil, même hors ligne.</p>
-<span class="badge">v1.8 · ferries + bus + avions vérifiés le 19 décembre 2026</span></header><style>
+<span class="badge">v1.9 · ferries + bus communes et îles + avions vérifiés le 19 décembre 2026</span></header><style>
 .topapp{max-width:760px;margin:0 auto;padding:28px 18px 8px}.appicon{width:min(240px,62vw);border-radius:52px;border:6px solid #e8f4f6;box-shadow:0 18px 40px #0008}.cover{width:100%;border-radius:28px;margin-top:26px;display:block}
 .phone{background:linear-gradient(180deg,#0a3d4a,#0b5568);border-radius:34px;margin:26px auto 10px;padding:26px 18px 18px;text-align:left;box-shadow:0 18px 40px #0007;position:relative;overflow:hidden}
 .phone h2{font-size:clamp(28px,7vw,42px);line-height:1.08;margin:8px 0 18px}.sail{position:absolute;right:22px;top:34px;font-size:34px}
@@ -190,9 +190,44 @@ document.getElementById('next-ferries').textContent=next.length?next.join(' · '
 <svg viewBox="0 0 640 220" role="img" aria-label="Animation illustrative du bus ligne 1" style="width:100%;border-radius:16px;background:linear-gradient(180deg,#fda4af,#0e7490)"><rect y="160" width="640" height="60" fill="#164e63"/><path d="M0 178 Q160 160 320 178 T640 178" stroke="#fff" stroke-width="5" fill="none" stroke-dasharray="18 14"/><g><rect x="70" y="78" width="210" height="82" rx="18" fill="#38bdf8"/><rect x="92" y="94" width="42" height="34" rx="6" fill="#164e63"/><rect x="146" y="94" width="42" height="34" rx="6" fill="#164e63"/><rect x="200" y="94" width="42" height="34" rx="6" fill="#164e63"/><circle cx="122" cy="166" r="20" fill="#111827"/><circle cx="232" cy="166" r="20" fill="#111827"/><text x="176" y="88" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">1</text><animateTransform attributeName="transform" type="translate" values="0 0;300 0;0 0" dur="7s" repeatCount="indefinite"/></g><text x="60" y="42" font-size="24" font-weight="700" fill="#fff">Arue</text><text x="430" y="42" font-size="24" font-weight="700" fill="#fff">Université</text></svg>
 <p>Animation illustrative — Image générée par IA. Horaires de vacances lignes 1 et 3 : 14 décembre 2026 – 10 janvier 2027.</p>
 <p class="src">Trajet : page réseau officielle Tere Tahiti, vérifiée le 19 décembre 2026.</p></article>
+
+<article class="card" data-c="ferry" data-s="apetahi express huahine raiatea tahaa bora bora maupiti autres iles sous le vent">
+<h2>⛴ Apetahi Express — autres îles Sous-le-Vent</h2>
+<p><strong>Aller mar. · ven. · dim.</strong> : Papeete 06:30 → Huahine 10:00, départ 10:20 → Raiatea 11:20, départ 11:40 → Taha‘a 12:25, départ 12:40 → Bora Bora 13:55, départ 14:15 → Maupiti 15:40.</p>
+<p><strong>Retour lun. · jeu. · sam.</strong> : Maupiti 06:30 → Bora Bora 07:55, départ 08:15 → Taha‘a 09:30, départ 09:45 → Raiatea 10:30, départ 10:50 → Huahine 11:50, départ 12:10 → Papeete 15:45.</p>
+<p><strong>Mercredi, Sous-le-Vent seulement</strong> (pas Papeete) : vers Maupiti Huahine 11:55 → Raiatea 12:55/13:10 → Taha‘a 13:55/14:10 → Bora Bora 15:25/15:40 → Maupiti 17:05 ; vers Huahine Maupiti 06:30 → Bora Bora 07:55 → Taha‘a 09:25/09:40 → Raiatea 10:25/10:40 → Huahine 11:40.</p>
+<p>⚠️ Réservation préalable confirmée et payée obligatoire, pièce d’identité, bagages : présentation 1 h avant (30 min main seulement), embarquement fermé 5 min avant. Horaires indicatifs, météo possible.</p>
+<p class="src">Grille en vigueur depuis le 7 décembre 2026, recoupée le 19 décembre 2026 ; compagnie officielle Tuatea Ferries, agences Tahiti, Moorea, Huahine, Raiatea, Taha‘a, Bora Bora, Maupiti.</p>
+<a class="cta" href="https://tuateaferries.com/fr/agences/">🎟 Agences et billets officiels</a></article>
+<article class="card" data-c="bus" data-s="bus communes tahiti papeete pirae arue mahina hitiaa taiarapu faaa punaauia paea papara teva i uta taiarapu ouest">
+<h2>🚌 Bus par commune — Tahiti, 12 communes</h2>
+<p><strong>Côte ouest</strong> : Papeete · Faa‘a (aéroport lignes 2, 12B, 20, 30, 30A, 30B) · Punaauia (Outumaoro, université lignes 1 et 3) · Paea (dont express 19E) · Papara (ligne 20) · Teva I Uta · Taiarapu-Ouest / Taravao (lignes 30, 30A vers Tautira, 30B vers Teahupo‘o, 31).</p>
+<p><strong>Côte est et presqu’île</strong> : Papeete · Pirae · Arue (lignes 1 et 2) · Mahina · Hitia‘a O Te Ra (Papenoo) · Taiarapu-Est (Tautira, Teahupo‘o).</p>
+<p>Réseau Tere Tahiti : 21 lignes régulières + 173 scolaires, service de jour, aucun départ de terminus après 18:20 relevé, dimanche très réduit ou absent selon ligne. Horaires complets par arrêt et temps réel sur l’officiel, aucun horaire inventé ici.</p>
+<p class="src">Direction des transports terrestres, service-public.pf, fiche mise à jour le 3 novembre 2026 ; réseau et horaires officiels Tere Tahiti vérifiés le 19 décembre 2026.</p>
+<a class="cta" href="https://teretahiti.pf/fr/nos-horaires">🕐 Horaires officiels par ligne et arrêt</a>
+<a class="cta" href="https://teretahiti.pf/fr/se-deplacer">📍 Itinéraire officiel</a></article>
+<article class="card" data-c="bus" data-s="bus moorea maiao tiahura papetoai haapiti vaiare lignes 1 2 3 4 autres iles">
+<h2>🚌 Bus Moorea-Maiao — lignes 1 à 4</h2>
+<p>Ligne 1 : Tiahura → Papetoai → Vaiare · Ligne 2 : Tiahura → Haapiti → Vaiare · Ligne 3 : Vaiare → Papetoai → Tiahura · Ligne 4 : Vaiare → Haapiti → Tiahura. Service lundi à samedi.</p>
+<p><strong>Jours fériés</strong> : lignes 1 et 2 départ Tiahura 07:00, lignes 3 et 4 départ Vaiare 08:00. Départ Vaiare 18:15 pouvant attendre les derniers ferries. Horaires semaine et vacances scolaires différents : vérifier l’officiel avant départ.</p>
+<p class="src">Transport Public de Moorea, rappels officiels des 10 et 19 novembre 2026, site mooreatransportpublic.com cité par l’opérateur, vérifié le 19 décembre 2026. Grille complète en image chez l’opérateur, non recopiée sans texte officiel.</p>
+<a class="cta" href="https://www.commune-moorea.net/transport-public-a-moorea/">🚌 Commune de Moorea-Maiao — transport public</a></article>
+<article class="card" data-c="bus" data-s="bus truck raiatea huahine bora bora tahaa maupiti autres iles sans horaires">
+<h2>🚌 Bus / truck — Raiatea, Huahine, Bora Bora, Taha‘a, Maupiti</h2>
+<p>Pas de grille d’horaires publique officielle trouvée le 19 décembre 2026 pour ces îles : le « truck » circule entre villages et chef-lieu (Uturoa, Fare, Vaitape) sans horaires publiés fiables. Aucun horaire inventé : se renseigner au quai, à l’aéroport, à la mairie ou à l’office de tourisme de l’île.</p>
+<p>Navette maritime locale Raiatea ⇄ Taha‘a depuis le quai d’Uturoa, plusieurs fois par jour en semaine, moins le week-end, sans service les jours fériés selon les sources 2026 : confirmer sur place.</p>
+<p class="src">Vérification le 19 décembre 2026, sources îles 2026 ; aucun opérateur bus officiel avec grille en ligne identifié.</p></article>
+<article class="card" data-c="avion" data-s="avions autres iles moorea huahine raiatea bora bora maupiti rangiroa fakarava tikehau nuku hiva hiva oa archipels">
+<h2>✈ Avions par île — durées et compagnies</h2>
+<p>Depuis Tahiti, durées minimales publiées : Moorea 15 min · Huahine 40 min · Raiatea 45 min (aéroport aussi pour Taha‘a) · Bora Bora 50 min, plus de 10 vols/jour Air Tahiti · Rangiroa ≈1 h · Fakarava ≈1 h 10 · Nuku Hiva dès 3 h 15. Maupiti, Tikehau, Manihi, Marquises, Australes, Gambier : fréquences selon jour, programme avril/novembre.</p>
+<p>Air Tahiti : 48 îles, 5 archipels + Rarotonga. Air Moana : Moorea, Huahine, Raiatea, Bora Bora, Rangiroa, Fakarava, Nuku Hiva, Hiva Oa, Tikehau annoncé avril 2027. Horaires du jour et réservation sur les officiels, aucun vol inventé.</p>
+<p class="src">Air Tahiti destinations officielles et Air Moana vérifiés le 19 décembre 2026.</p>
+<a class="cta" href="https://www.airtahiti.com/toutes-nos-destinations">✈ Air Tahiti — toutes les îles</a>
+<a class="cta" href="https://www.airtahiti.com/horaires-vols">🕐 Air Tahiti — horaires des vols</a></article>
 <article class="card" data-c="info" data-s="sources dates vérification tarifs">
 <h2>Sources et dates</h2>
-<p>Instantané mis à jour le 19 décembre 2026 (v1.8 ferries vérifiés + bus complet + avions) à partir des sources datées indiquées sur chaque carte. Les tarifs ne sont pas affichés ici : les sources consultées divergent, donc rien n’est affirmé sans grille officielle à jour.</p>
+<p>Instantané mis à jour le 19 décembre 2026 (v1.9 ferries Tahiti-Moorea et Apetahi Express + bus communes Tahiti et Moorea + avions par île) à partir des sources datées indiquées sur chaque carte. Les tarifs ne sont pas affichés ici : les sources consultées divergent, donc rien n’est affirmé sans grille officielle à jour.</p>
 <p class="src">Ferry : vaearai.com/tahiti-moorea (semaine 14–20 déc. 2026) · tuateaferries.com (grille 9 fév. 2026) · mylittlepolynesia.com/horaires-ferry-tahiti-moorea (mis à jour il y a 2 jours, vérifié 19 déc. 2026) · Bus : service-public.pf (3 novembre 2026), teretahiti.pf (vérifié le 19 décembre 2026) · Avions : airtahiti.com et en.airmoana.com (vérifiés le 19 décembre 2026)</p>
 <a class="cta" href="mailto:contactniua@gmail.com?subject=Niua%20Transports%20-%20question">✉ Poser une question</a></article>
 </section>
@@ -208,7 +243,7 @@ cards.forEach(c=>{const ok=(f==='all'||c.dataset.c===f)&&(!s||(c.dataset.s+' '+c
 empty.classList.toggle('hide',n>0)}
 tabs.forEach(t=>t.onclick=()=>{tabs.forEach(x=>x.classList.remove('on'));t.classList.add('on');f=t.dataset.f;run()});
 q.oninput=run;run();
-</script><p style="text-align:center;opacity:.75;font-size:.85rem">Version 1.8 ferries Aremiti / Tauati / Vaeara‘i + bus Tere Tahiti toutes lignes vérifiées + avions Air Tahiti / Air Moana + GPS/push consentis — 19 décembre 2026 · contactniua@gmail.com</p><script>if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{})</script><section id="niua-geo" style="max-width:760px;margin:24px auto;padding:20px;text-align:center">
+</script><p style="text-align:center;opacity:.75;font-size:.85rem">Version 1.9 ferries Aremiti / Tauati / Vaeara‘i / Apetahi Express + bus Tere Tahiti communes et Moorea + avions Air Tahiti / Air Moana par île + GPS/push consentis — 19 décembre 2026 · contactniua@gmail.com</p><script>if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{})</script><section id="niua-geo" style="max-width:760px;margin:24px auto;padding:20px;text-align:center">
 <h2>📍 Autour de moi — GPS, bus, logements, voitures</h2>
 <p>Consentement explicite seulement. Aucun suivi caché, aucune position en arrière-plan, aucune note inventée : étoiles seulement avec avis réels vérifiés (nombre + source), mieux notés vérifiés d’abord.</p>
 <p><button id="niua-gps-on" style="min-height:48px;padding:12px 18px">Activer ma position</button>
@@ -220,7 +255,7 @@ q.oninput=run;run();
 <button id="niua-push-off" style="min-height:48px;padding:12px 18px">Désactiver</button></p>
 <p id="niua-push-status">Notifications désactivées (aucun envoi).</p>
 </section>
-<script>/*niua-geo-push v1.8*/
+<script>/*niua-geo-push v1.9*/
 /* Niua GPS + push — consentement explicite, aucun suivi caché.
    - GPS: uniquement après clic "Activer ma position", une seule mesure (pas de watch, pas d'arrière-plan).
    - Position gardée sur l'appareil (localStorage), jamais envoyée sans backend configuré + consentement séparé.
