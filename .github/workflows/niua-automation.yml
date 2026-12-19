@@ -104,8 +104,8 @@ jobs:
               proj=$(dirname "$settings")
               (cd "$proj" && gradle --no-daemon testDebugUnitTest assembleDebug bundleRelease)
             fi
-            find "$proj" -path "*/outputs/*" \( -name "*.apk" -o -name "*.aab" \) -exec cp {} "dist/$slug/" \;
-            ls -l "dist/$slug"
+            find "$proj" -path "*/outputs/*" \( -name "*.apk" -o -name "*.aab" \) | while read -r f; do case "$f" in *.apk) cp "$f" "dist/${slug}-debug.apk";; *.aab) cp "$f" "dist/${slug}-release.aab";; esac; done
+            ls -l dist
           done
       - uses: actions/upload-artifact@v4
         with:
