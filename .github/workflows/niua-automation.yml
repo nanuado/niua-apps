@@ -6,6 +6,12 @@ on:
     tags: ["v*"]
   pull_request:
   workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "Tag de Release existant a completer avec APK/AAB (ex. v1.4.0), vide sinon"
+        required: false
+        default: ""
+        type: string
 
 permissions:
   contents: read
@@ -109,7 +115,7 @@ jobs:
 
   release:
     name: Release sur tag
-    if: ${{ startsWith(github.ref, 'refs/tags/v') }}
+    if: ${{ startsWith(github.ref, 'refs/tags/v') || (github.event_name == 'workflow_dispatch' && inputs.release_tag != '') }}
     needs: [tests, android]
     runs-on: ubuntu-latest
     permissions:
@@ -123,6 +129,7 @@ jobs:
       - name: Joindre APK, AAB et ZIP a la Release
         uses: softprops/action-gh-release@v2
         with:
+          tag_name: ${{ inputs.release_tag || github.ref_name }}
           files: |
             dist/**/*.apk
             dist/**/*.aab
